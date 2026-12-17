@@ -12,6 +12,7 @@ def main():
     assert len(text) <= 140
     before_paren = text.split("(", 1)[0].strip()
     assert len(before_paren.split()) == 3, before_paren
+    assert text.endswith(")"), text
 
     try:
         os.makedirs("/output", exist_ok=True)
